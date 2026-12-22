@@ -1,4 +1,5 @@
-import {Box, Flash} from '@primer/react'
+import { Flash } from '@primer/react';
+import { Box } from '@datalayer/primer-addons';
 import {
   ErrorListProps,
   FormContextType,

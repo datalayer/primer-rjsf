@@ -1,4 +1,5 @@
-import {Box, Button} from "@primer/react";
+import { Button } from "@primer/react";
+import { Box } from "@datalayer/primer-addons";
 import {
   getSubmitButtonOptions,
   FormContextType,
