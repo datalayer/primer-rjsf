@@ -1,5 +1,5 @@
 import { CSSProperties } from "react";
-import {Box} from '@primer/react'
+import { Box } from '@datalayer/primer-addons';
 import {
   ArrayFieldTemplateItemType,
   FormContextType,

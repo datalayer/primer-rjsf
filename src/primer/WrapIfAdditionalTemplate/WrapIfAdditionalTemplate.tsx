@@ -1,5 +1,6 @@
 import { CSSProperties } from "react";
-import { Box, FormControl, TextInput } from "@primer/react";
+import { FormControl, TextInput } from "@primer/react";
+import { Box } from "@datalayer/primer-addons";
 import {
   ADDITIONAL_PROPERTY_FLAG,
   FormContextType,
